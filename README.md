@@ -2,8 +2,9 @@
 
 This repository contains the numerical experiments accompanying the manuscript
 by Ethan Young, Guido Montúfar, and Rishi Sonthalia. Each notebook contains the
-complete code for its experiments. The `figures/` folder contains the seven
-numerical figures from the manuscript and experimental appendix.
+complete code, written and organized with assistance from GPT-5.6 Sol, for its experiments.
+The `figures/` folder contains the seven
+simulation results from the manuscript and experimental appendix.
 
 ## Notebooks and figures
 

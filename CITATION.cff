@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these experiments, please cite the accompanying manuscript."
+title: "One-Step Feature Learning in Two-Layer Networks: Polynomial Features"
+type: software
+authors:
+  - family-names: Young
+    given-names: Ethan
+  - family-names: Montúfar
+    given-names: Guido
+  - family-names: Sonthalia
+    given-names: Rishi

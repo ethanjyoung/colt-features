@@ -85,26 +85,6 @@ residual direction `X.T @ (y - f0) / n`; these are asymptotically equivalent
 under the pure-noise model. The notebook preserves the original experimental
 convention for reproduction and computes the full gradient with the residual.
 
-## Verification
-
-- All 210 manuscript-scale synthetic fits and the full feature-matrix comparison
-  have been rerun from the standalone notebook. The retained numerical summaries
-  agree to six decimal places (maximum absolute difference below 5 × 10⁻⁷).
-  The original full-precision spectral arrays were unavailable for comparison.
-- The operator-norm figure was regenerated from all 70 embedded trial records.
-  The reconstructed summary matches the original recorded statistics within
-  their rounding precision. Fresh CUDA trials have not been rerun locally.
-- All four real-data PNGs exactly match the historical validated full-run
-  checksums and the manuscript's raster files. The scientific functions and
-  manuscript configurations were checked against that original run.
-  Reduced fresh computations and cache replay passed using temporary synthetic
-  IDX fixtures; the official-data full runs were not repeated because dataset
-  downloads were inaccessible in the validation environment.
-
-The bundled synthetic and operator-norm PNGs are newly regenerated images.
-The bundled image-experiment PNGs are the original validated full-run outputs.
-Small rendering differences can occur with different hardware or package versions.
-
 ## Citation
 
 Please cite the accompanying manuscript if you use these experiments.
